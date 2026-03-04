@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - OrienteX</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #1A2E1A;
+            background: linear-gradient(150deg, #e8ede4 0%, #F0F2ED 60%, #dde8d8 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 40px rgba(58, 125, 68, 0.10);
+            border: 1px solid rgba(58, 125, 68, 0.15);
+        }
+
+        .logo-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .logo-icon {
+            width: 44px;
+            height: 44px;
+            background: #3A7D44;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-icon svg {
+            width: 26px;
+            height: 26px;
+            fill: none;
+            stroke: #fff;
+            stroke-width: 2.2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: #3A7D44;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text span {
+            color: #FF8F00;
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1A2E1A;
+            margin-bottom: 6px;
+        }
+
+        .date {
+            font-size: 13px;
+            font-style: italic;
+            color: #7a9e7a;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            font-size: 14px;
+            color: #3a4e3a;
+            margin-bottom: 28px;
+            padding: 16px 20px;
+            background: rgba(58, 125, 68, 0.06);
+            border-left: 3px solid #3A7D44;
+            border-radius: 0 10px 10px 0;
+        }
+
+        h2 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3A7D44;
+            margin-top: 28px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 16px;
+            background: #FF8F00;
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        p {
+            font-size: 14px;
+            color: #2e3e2e;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style: none;
+            margin-left: 16px;
+            margin-bottom: 12px;
+        }
+
+        ul li {
+            font-size: 14px;
+            color: #2e3e2e;
+            margin-bottom: 6px;
+            padding-left: 6px;
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        ul li::before {
+            content: "▸";
+            color: #FF8F00;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0 14px 0;
+        }
+
+        .tag {
+            background: rgba(58, 125, 68, 0.1);
+            border: 1px solid rgba(58, 125, 68, 0.25);
+            color: #3A7D44;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+
+        .links {
+            margin-left: 16px;
+            margin-bottom: 12px;
+        }
+
+        .links a {
+            display: block;
+            font-size: 14px;
+            color: #3A7D44;
+            text-decoration: underline;
+            margin-bottom: 4px;
+        }
+
+        .links a:hover {
+            color: #FF8F00;
+        }
+
+        .contact {
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #3A7D44;
+            margin-top: 6px;
+            background: rgba(58, 125, 68, 0.08);
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(58, 125, 68, 0.2);
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, rgba(58, 125, 68, 0.2), transparent);
+            margin: 32px 0 8px;
+        }
+
+        .language-selector {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .language-selector button {
+            background: transparent;
+            border: 1.5px solid #3A7D44;
+            color: #3A7D44;
+            padding: 8px 22px;
+            margin: 0 6px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.25s;
+        }
+
+        .language-selector button:hover {
+            background: rgba(58, 125, 68, 0.08);
+        }
+
+        .language-selector button.active {
+            background: #3A7D44;
+            color: #fff;
+        }
+
+        .content {
+            display: none;
+        }
+
+        .content.active {
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 24px 18px; }
+            h1 { font-size: 21px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="logo-row">
+            <div class="logo-icon">
+                <!-- Simple orienteering compass/target icon -->
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9"/>
+                    <circle cx="12" cy="12" r="3"/>
+                    <line x1="12" y1="3" x2="12" y2="6"/>
+                    <line x1="12" y1="18" x2="12" y2="21"/>
+                    <line x1="3" y1="12" x2="6" y2="12"/>
+                    <line x1="18" y1="12" x2="21" y2="12"/>
+                </svg>
+            </div>
+            <div class="logo-text">Oriente<span>X</span></div>
+        </div>
+
+        <div class="language-selector">
+            <button onclick="showLanguage('en')" id="btn-en" class="active">English</button>
+            <button onclick="showLanguage('uk')" id="btn-uk">Українська</button>
+        </div>
+
+        <!-- ─────────────── ENGLISH ─────────────── -->
+        <div id="content-en" class="content active">
+            <h1>Privacy Policy</h1>
+            <p class="date">Last Updated: March 4, 2026</p>
+
+            <p class="intro">OrienteX is a self-training app for sports orienteering. It lets you upload your own orienteering map, place control points, navigate with GPS during training, and review your results. This policy explains what data the app uses and how.</p>
+
+            <h2>1. Data We Collect</h2>
+            <p>OrienteX does <strong>not</strong> collect, transmit, or store any personal data on external servers. All data stays on your device:</p>
+            <div class="tag-list">
+                <span class="tag">Maps (photos)</span>
+                <span class="tag">Control point layouts</span>
+                <span class="tag">Training routes</span>
+                <span class="tag">GPS tracks</span>
+                <span class="tag">Training results &amp; splits</span>
+                <span class="tag">App settings</span>
+            </div>
+            <p>All of the above is stored in a local SQLite database and SharedPreferences on your device only.</p>
+
+            <h2>2. Location (GPS)</h2>
+            <p>The app requests access to your device's GPS to track your position during training sessions. This is the core feature of the app — without location access, navigation and result recording are not possible.</p>
+            <ul>
+                <li><strong>Fine &amp; Coarse Location</strong> — used while the app is open to show your position on the map.</li>
+                <li><strong>Background Location</strong> — used to continue recording your track if the screen turns off during training. The app requests this permission explicitly and only uses it during an active training session.</li>
+            </ul>
+            <p>Location data is never transmitted outside your device. It is saved locally as a GPS track for your personal results review.</p>
+
+            <h2>3. Camera &amp; Photos</h2>
+            <p>The app may request camera access so you can photograph a printed orienteering map and add it directly from the camera. You can also import map images from your photo gallery. Images are stored locally and are not shared with third parties.</p>
+
+            <h2>4. Internet Access</h2>
+            <p>The app uses internet access for one purpose only: loading satellite tile imagery during the map calibration step, so you can align your scanned map with real-world coordinates. Tiles are fetched from:</p>
+            <div class="links">
+                <a href="https://policies.google.com/privacy" target="_blank">→ Google Maps (satellite layer)</a>
+                <a href="https://www.esri.com/en-us/privacy/privacy/privacy" target="_blank">→ ArcGIS World Imagery (fallback)</a>
+            </div>
+            <p>No personal data is sent during these requests — only standard tile coordinates (zoom level, tile x/y).</p>
+
+            <h2>5. Route Export &amp; Import</h2>
+            <p>You can export a route as an <code>.oroute</code> file and share it with other OrienteX users. These files contain only the control point layout you designed — no GPS tracks, no personal information. Sharing is done through your device's standard share sheet (OS-level); we do not operate any sharing infrastructure.</p>
+
+            <h2>6. No Advertising</h2>
+            <p>OrienteX contains no advertisements and does not integrate any ad networks or analytics SDKs.</p>
+
+            <h2>7. Children's Privacy</h2>
+            <p>OrienteX does not knowingly collect personal information from children under 13. The app does not require account creation or any personal data input to function.</p>
+
+            <h2>8. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Any significant changes will be reflected here with an updated "Last Updated" date.</p>
+
+            <div class="divider"></div>
+
+            <h2>9. Contact</h2>
+            <p>If you have questions or concerns about this Privacy Policy, please contact us:</p>
+            <span class="contact">iridimko.games@gmail.com</span>
+        </div>
+
+        <!-- ─────────────── UKRAINIAN ─────────────── -->
+        <div id="content-uk" class="content">
+            <h1>Політика конфіденційності</h1>
+            <p class="date">Останнє оновлення: 4 березня 2026 року</p>
+
+            <p class="intro">OrienteX — це додаток для самостійного тренування зі спортивного орієнтування. Він дозволяє завантажити власну карту, розставити контрольні пункти, пересуватися з GPS під час тренування та переглядати результати. Ця політика пояснює, які дані використовує додаток і яким чином.</p>
+
+            <h2>1. Які дані ми збираємо</h2>
+            <p>OrienteX <strong>не збирає, не передає і не зберігає</strong> жодних персональних даних на зовнішніх серверах. Усі дані залишаються на вашому пристрої:</p>
+            <div class="tag-list">
+                <span class="tag">Карти (фотографії)</span>
+                <span class="tag">Розміщення КП</span>
+                <span class="tag">Маршрути тренувань</span>
+                <span class="tag">GPS-треки</span>
+                <span class="tag">Результати та сплити</span>
+                <span class="tag">Налаштування додатку</span>
+            </div>
+            <p>Усе перераховане зберігається в локальній базі даних SQLite та SharedPreferences виключно на вашому пристрої.</p>
+
+            <h2>2. Геолокація (GPS)</h2>
+            <p>Додаток запитує доступ до GPS пристрою для відстеження вашого положення під час тренування. Це основна функція додатку — без доступу до геолокації навігація та запис результатів неможливі.</p>
+            <ul>
+                <li><strong>Точне та приблизне місцезнаходження</strong> — використовується, поки додаток відкритий, щоб показувати вашу позицію на карті.</li>
+                <li><strong>Геолокація у фоновому режимі</strong> — використовується для продовження запису треку, якщо екран вимикається під час тренування. Додаток запитує цей дозвіл явно і використовує його лише під час активної тренувальної сесії.</li>
+            </ul>
+            <p>Дані геолокації ніколи не передаються за межі вашого пристрою. Вони зберігаються локально як GPS-трек для перегляду особистих результатів.</p>
+
+            <h2>3. Камера та фото</h2>
+            <p>Додаток може запитати доступ до камери, щоб ви могли сфотографувати друковану карту орієнтування та додати її безпосередньо з камери. Ви також можете імпортувати зображення карти з галереї. Зображення зберігаються локально і не передаються третім особам.</p>
+
+            <h2>4. Доступ до інтернету</h2>
+            <p>Додаток використовує інтернет лише з однією метою: завантаження супутникових тайлів під час калібрування карти, щоб ви могли суміщати відскановану карту з реальними координатами. Тайли завантажуються з:</p>
+            <div class="links">
+                <a href="https://policies.google.com/privacy" target="_blank">→ Google Maps (супутниковий шар)</a>
+                <a href="https://www.esri.com/en-us/privacy/privacy/privacy" target="_blank">→ ArcGIS World Imagery (резервний варіант)</a>
+            </div>
+            <p>Жодні персональні дані не надсилаються під час цих запитів — лише стандартні координати тайлів (рівень масштабування, x/y тайла).</p>
+
+            <h2>5. Експорт та імпорт маршрутів</h2>
+            <p>Ви можете експортувати маршрут у форматі <code>.oroute</code> та поділитися ним з іншими користувачами OrienteX. Ці файли містять лише розміщення контрольних пунктів, які ви створили — без GPS-треків та персональних даних. Обмін здійснюється через стандартний механізм поширення вашого пристрою (рівень ОС); ми не керуємо жодною інфраструктурою обміну.</p>
+
+            <h2>6. Без реклами</h2>
+            <p>OrienteX не містить реклами та не інтегрує жодних рекламних мереж або аналітичних SDK.</p>
+
+            <h2>7. Конфіденційність дітей</h2>
+            <p>OrienteX свідомо не збирає персональну інформацію від дітей до 13 років. Додаток не вимагає створення облікового запису або введення будь-яких персональних даних для роботи.</p>
+
+            <h2>8. Зміни в політиці</h2>
+            <p>Ми можемо час від часу оновлювати цю Політику конфіденційності. Будь-які суттєві зміни будуть відображені тут з оновленою датою «Останнє оновлення».</p>
+
+            <div class="divider"></div>
+
+            <h2>9. Контакти</h2>
+            <p>Якщо у вас є питання або зауваження щодо цієї Політики конфіденційності, зв'яжіться з нами:</p>
+            <span class="contact">iridimko.games@gmail.com</span>
+        </div>
+
+    </div>
+
+    <script>
+        function showLanguage(lang) {
+            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.language-selector button').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
